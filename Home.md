@@ -2,7 +2,7 @@
 
 ## About Us
 
-1.  [What is Knowledge for Good?](What-Is-Knowledge-for-Good?)
+1.  [What is Knowledge for Good?](https://github.com/knowledge-for-good/knowledgeforgood/wiki/Home/_edit#what-is-knowledge-for-good)
 2.  What is Knowledge for Good for?
 3.  What Problem Does Knowledge for Good solve?
 4.  What Principles Power Knowledge for Good?
