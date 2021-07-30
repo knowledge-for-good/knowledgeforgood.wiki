@@ -6,7 +6,7 @@ In each category below you are encouraged to submit ONE technology tool that you
 
 ### Browser Extensions
 
-*   [OneTab](https://chrome.google.com/webstore/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall?hl=en) 
+*   [OneTab](https://chrome.google.com/webstore/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall?hl=en)
     *   Chrome; Free; Save up to 95% memory and reduce tab clutter
 
 ### Writing/Notetaking
