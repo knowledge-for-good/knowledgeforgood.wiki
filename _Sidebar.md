@@ -1,6 +1,8 @@
 ### [**🏠 Home**](https://github.com/bounswe/2021SpringGroup5/wiki)
 
-### **☎️ Communication Plan**
+### **☎️ Community Learning**
+
+*   [Weekly Community Practice](https://github.com/knowledge-for-good/knowledgeforgood/wiki/Community-Practice) 
 
 ### **🥇 Weekly Efforts**
 
