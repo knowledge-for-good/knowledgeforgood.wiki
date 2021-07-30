@@ -1,14 +1,14 @@
-#Welcome to the Knowledge for Good wiki!
+# Welcome to the Knowledge for Good wiki!
 
-##About Us
+## About Us
 
-##Research
+## Research
 
-##Team Members
+## Team Members
 
 *   Avi Drucker
 *   Linnea Schluessler
 
-##Meeting Notes
+## Meeting Notes
 
 *   Ex.
