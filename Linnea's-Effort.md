@@ -1,3 +1,31 @@
+# Wednesday, August 11, 2021
+
+7:30-8: Check-in w/ Avi
+
+8-8:30: Organizing thoughts for the day, breakfast, journaling, closed tabs
+
+8:30-9: Thinking about the elevator pitch video
+
+Closed [116](https://github.com/knowledge-for-good/knowledgeforgood/issues/116) 
+
+Working on [182](https://github.com/knowledge-for-good/knowledgeforgood/issues/182)
+
+Looking at all video issues
+
+Combing all video files
+
+Break at 9:45-10
+
+10:  [191](https://github.com/knowledge-for-good/knowledgeforgood/issues/191)
+
+12-1: Selam
+
+Set up lights for recording video
+
+# Tuesday, August 10, 2021
+
+Emotional health/rest day.
+
 # Monday, August 9, 2021
 
 ### Time 
@@ -16,7 +44,7 @@ Love wins
 
 *   updated DemoCreator 5.1.0
 *   Date for video 7/6/2021
-*   Question: 
+*   Question:
 
 ![](https://user-images.githubusercontent.com/38668794/128715958-fa3a2ad9-dbd4-405d-8090-06f3d8d52236.png)
 
